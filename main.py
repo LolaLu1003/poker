@@ -3,7 +3,7 @@ from logic import Move, Player, HandRank
 import random
 
 class MyPlayer(Player):
-    name = 'Ultra-Adaptive-Gemini'
+    name = 'Ultra-Adaptive-duoduo'
     image_path = "images/iamge.png"
 
     def __init__(self) -> None:
